@@ -1,0 +1,16 @@
+{
+ "version": "1.5.27",
+ "installerUrl": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.27/EjarApp-Setup-x64.exe",
+ "installerUrlX86": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.27/EjarApp-Setup-x86.exe",
+ "installers": {
+  "x64": {
+   "sha256": "72f9b80fef200a20930fbaad017cdd37bd57c02fd3f6e74b9bec8f7c47dcf5b6",
+   "size": 103218203
+  },
+  "x86": {
+   "sha256": "f960af86f81218f5f2d6fec39ba0992559dbf6ae463c71f4410faa0356a0d203",
+   "size": 96195824
+  }
+ },
+ "notes": "جديد 1.5.27: زر دخول أكبر باهت غير نشط حتى الرقم السري الصحيح للمستخدم المختار فيصبح أخضر نشطاً كما في الأقساط، مع عين إظهار/إخفاء وتبديل المستخدم يعيد الفحص، دون تسريب الرقم السري أو تسجيله (التحقق على الخادم يعيد نعم/لا فقط). التحديث الآلي عند الفتح قبل الدخول دون موافقة أو زر، وبيان التحديث من GitHub أولاً ثم Drive احتياطياً والمثبّتات من GitHub Releases بنطاقات مسموحة https فقط ورسالة خطأ بالسبب الحقيقي. مثبّتان صامتان يفتحان البرنامج. على نفس رابط /exec الدائم."
+}

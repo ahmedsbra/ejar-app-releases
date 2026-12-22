@@ -1,16 +1,16 @@
 {
- "version": "1.5.30",
- "installerUrl": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.30/EjarApp-Setup-x64.exe",
- "installerUrlX86": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.30/EjarApp-Setup-x86.exe",
+ "version": "1.5.31",
+ "installerUrl": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.31/EjarApp-Setup-x64.exe",
+ "installerUrlX86": "https://github.com/ahmedsbra/ejar-app-releases/releases/download/v1.5.31/EjarApp-Setup-x86.exe",
  "installers": {
   "x64": {
-   "sha256": "3e18cbf96658d4fc858f3d096f29b292acbffe7a7a986c81dc64e6370925d779",
-   "size": 103178154
+   "sha256": "aba3733f367af4a9329e199be3c6dcb87d9da28b3dea8754b232875add8424cd",
+   "size": 103250862
   },
   "x86": {
-   "sha256": "fb24b82397ea1bb1237451317fe32af2551b8ff9886f6179a04ec0190915f5e3",
-   "size": 96155792
+   "sha256": "f61a00b1cb0f553a96e10c1e98d7c5f04a80fd0efd2777e066e2677cafa82766",
+   "size": 96228504
   }
  },
- "notes": "جديد 1.5.30: تقرير «المسدد وغير المسدد» عن فترة من تاريخ إلى تاريخ بسجل إجمالي المستحق على العميل، ومربعا اختيار أعلى التقرير: «بالأرصدة» سجل إجمالي لكل عميل مسدد وغير مسدد مع مجموع نهائي، و«بالتفصيل» كل سجلات العملاء ودفعاتهم غير المسددة بتجميع فرعي ومجاميع على مستوى العميل، ومجاميع فورية تتحدث مع الفترة والاختيار، وقائمة لاختيار موقع واحد أو جميع المواقع، طباعة/PDF وExcel وجوال (28 تقريراً). مثبتان صامتان يفتحان البرنامج، والتحديث الآلي عند الفتح قبل الدخول، على نفس رابط /exec الدائم للجوال."
+ "notes": "جديد 1.5.31: في تقرير «المسدد وغير المسدد عن فترة» قائمة تحرير وسرد لاختيار «الكل — المسدد وغير المسدد» أو «المسدد فقط» أو «غير المسدد فقط (بما فيه السداد الجزئي)»، تعمل مع مربعي بالأرصدة/بالتفصيل والفترة والموقع والمجاميع الفورية، ويظهر الاختيار في عنوان التقرير ومعاينته وطباعته/PDF وExcel والجوال على نفس رابط /exec الدائم. مثبتان صامتان يفتحان البرنامج، والتحديث الآلي عند الفتح قبل الدخول."
 }
